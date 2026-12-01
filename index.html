@@ -1,1 +1,193 @@
-Hello World
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>業務執行與進度追蹤平台</title>
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --secondary: #3b82f6;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft JhengHei", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+    header {
+      background-color: var(--primary);
+      color: #ffffff;
+      padding: 3.5rem 1.5rem;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+      letter-spacing: 0.05em;
+    }
+    header p {
+      font-size: 1.05rem;
+      color: #dbeafe;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    main {
+      max-width: 1024px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 1.5rem;
+      color: var(--primary);
+      margin-bottom: 2rem;
+      font-weight: 700;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 3rem;
+    }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.75rem;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-badge {
+      display: inline-block;
+      background-color: #eff6ff;
+      color: var(--secondary);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+      align-self: flex-start;
+    }
+    .card h2 {
+      font-size: 1.25rem;
+      color: var(--text-main);
+      margin-bottom: 0.75rem;
+    }
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+    .contact-box {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    }
+    .contact-box h2 {
+      font-size: 1.35rem;
+      color: var(--primary);
+      margin-bottom: 0.75rem;
+    }
+    .contact-box p {
+      color: var(--text-muted);
+      margin-bottom: 1.25rem;
+    }
+    .contact-list {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.5rem;
+      font-size: 1rem;
+      font-weight: 500;
+    }
+    .contact-list li {
+      background-color: var(--bg);
+      padding: 0.5rem 1.25rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.875rem;
+      border-top: 1px solid var(--border);
+      margin-top: 2rem;
+    }
+    @media (max-width: 600px) {
+      header {
+        padding: 2.5rem 1rem;
+      }
+      header h1 {
+        font-size: 1.6rem;
+      }
+      .contact-list {
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>業務執行與進度追蹤平台</h1>
+    <p>整合現場巡檢、材料進場與公文簽核資訊，提供即時透明的作業管理介面</p>
+  </header>
+  <main>
+    <h2 class="section-title">核心業務與執行成果</h2>
+    <div class="grid">
+      <article class="card">
+        <div>
+          <span class="card-badge">項目一</span>
+          <h2>路燈巡檢記錄查詢</h2>
+          <p>完整登錄各區域路燈編號、故障通報時間與修復狀態，支援快速檢索歷史維護紀錄，確保夜間道路照明安全。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <span class="card-badge">項目二</span>
+          <h2>工程材料進場管理</h2>
+          <p>系統化追蹤鋼筋、混凝土與管材等大宗材料進場批次、出廠檢驗報告及抽驗結果，嚴格把關施工品質。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <span class="card-badge">項目三</span>
+          <h2>簽稿進度追蹤</h2>
+          <p>即時更新專案公文、請款單據與變更設計簽呈之審核節點，明確掌握承辦進度與預計完成時程。</p>
+        </div>
+      </article>
+    </div>
+    <section class="contact-box">
+      <h2>業務聯絡窗口</h2>
+      <p>如對上述資料查詢或系統操作有任何疑問，請透過以下方式與承辦人員聯繫：</p>
+      <ul class="contact-list">
+        <li>承辦單位：工務管理課</li>
+        <li>聯絡電話：(03) 388-0000 分機 123</li>
+        <li>電子信箱：service@example.gov.tw</li>
+        <li>服務時間：週一至週五 08:30 - 17:30</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    &copy; 2026 業務執行與進度追蹤平台 版權所有
+  </footer>
+</body>
+</html>
